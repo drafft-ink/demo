@@ -60,8 +60,8 @@
     .catch(() => {});
 </script>
 <script type="module">
-  // The build script puts a hash in place of 3dc1ae41798a, so a new build never mixes with a cached old one.
-  const BUILD = "3dc1ae41798a";
+  // The build script puts a hash in place of 56969ed978e1, so a new build never mixes with a cached old one.
+  const BUILD = "56969ed978e1";
   const fail = (e) => {
     console.error(e);
     window.__error = String(e);
@@ -97,7 +97,7 @@
   const mark = (name) => { (window.__marks ||= {})[name] = Math.round(performance.now()); };
   // Two builds of the app. `pkg` draws with WebGPU. `pkg-gl` draws with WebGL2 and is fetched only when the browser has
   // no WebGPU adapter (`?renderer=gl` forces it, `?renderer=gpu` forbids it), so the normal build is never slowed or grown by it.
-  const BUILD_GL = "b9237e6bfcee";
+  const BUILD_GL = "b81cf75951e4";
   const adapterOk = async () => {
     try { return Boolean(navigator.gpu && await navigator.gpu.requestAdapter()); } catch (_) { return false; }
   };
